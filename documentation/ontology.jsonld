@@ -106,10 +106,10 @@
   } ],
   "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "en",
-    "@value" : "EDINT Environmental Sensors Ontology, Climatology Case. EDINT. Revision: v0.1.0."
+    "@value" : "EDINT Environmental Sensors Ontology, Climatology Case. EDINT. Revision: v0.2.1."
   }, {
     "@language" : "es",
-    "@value" : "Ontología EDINT de Sensores Medioambientales, caso Climatología. EDINT. Revisión: v0.1.0."
+    "@value" : "Ontología EDINT de Sensores Medioambientales, caso Climatología. EDINT. Revisión: v0.2.1."
   } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -168,10 +168,13 @@
     "@value" : "Climatología"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://edint.es/def/climatologia/0.1.0"
+    "@id" : "https://edint.es/def/climatologia/0.2.1"
+  } ],
+  "http://www.w3.org/2002/07/owl#priorVersion" : [ {
+    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-climatologia/releases/tag/v0.2.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.1.0"
+    "@value" : "0.2.1"
   } ],
   "https://schema.org/codeRepository" : [ {
     "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-climatologia"
