@@ -7,7 +7,7 @@ prefixes:
   unit: http://qudt.org/vocab/unit/
   time: http://www.w3.org/2006/time#
   gsp: http://www.opengis.net/ont/geosparql#
-  schema: http://schema.org/
+  schema: https://schema.org/
   edintmed: https://edint.es/def/medio-ambiente#
   edintkos-vars: https://edint.es/kos/EnvironmentalProperty/
   edintkos-foi: https://edint.es/kos/FeaturesOfInterest/
